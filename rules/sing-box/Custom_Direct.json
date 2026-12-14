@@ -3,7 +3,8 @@
   "rules": [
     {
       "domain": [
-        "appstorrent.ru"
+        "appstorrent.ru",
+        "static01.flowaccess.org",
       ],
       "domain_suffix": [
         "pc528.net",
