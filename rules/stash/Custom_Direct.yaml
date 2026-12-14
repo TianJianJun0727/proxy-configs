@@ -2,12 +2,13 @@
 # AUTHOR: TianJianJun0727
 # REPO: https://github.com/TianJianJun0727/proxy-configs
 # UPDATED: 2026-11-18 23:57:34
-# DOMAIN: 1
+# DOMAIN: 2
 # DOMAIN-SUFFIX: 3
-# TOTAL: 4
+# TOTAL: 5
 
 payload:
   - DOMAIN,appstorrent.ru
+  - DOMAIN,static01.flowaccess.org
   - DOMAIN-SUFFIX,pc528.net
   - DOMAIN-SUFFIX,downloadly.ir
   - DOMAIN-SUFFIX,landiannews.com
