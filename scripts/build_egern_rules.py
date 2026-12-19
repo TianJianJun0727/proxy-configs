@@ -94,10 +94,19 @@ def main():
         if any(n not in sources for n in names): raise ValueError(f'{group}: unknown source')
     needed = {n for names in groups.values() for n in names}
     fetched = {}
+    errors = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as executor:
-        for name, obj in executor.map(fetch, [(n, sources[n]) for n in sorted(needed)]):
-            fetched[name] = obj
-            print('Fetched', name, flush=True)
+        futures = {executor.submit(fetch, (n, sources[n])): n for n in sorted(needed)}
+        for future in concurrent.futures.as_completed(futures):
+            try:
+                name, obj = future.result()
+                fetched[name] = obj
+                print('Fetched', name, flush=True)
+            except Exception as exc:
+                errors.append(str(exc))
+                print(f'Upstream error: {exc}', file=sys.stderr, flush=True)
+    if errors:
+        raise ValueError(f'{len(errors)} upstream source(s) failed; no outputs updated')
     results = {}
     for group, names in groups.items():
         result, before, after = build(names, fetched)
