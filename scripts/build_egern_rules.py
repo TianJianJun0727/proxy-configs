@@ -21,8 +21,11 @@ def fetch(item):
     if not isinstance(url, str) or not url.startswith('https://'):
         raise ValueError(f'{name}: only HTTPS URLs are supported')
     req = urllib.request.Request(url, headers={'User-Agent': 'Egern-Rule-Builder/1.0'})
-    with urllib.request.urlopen(req, timeout=60) as res:
-        data = res.read(20_000_001)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as res:
+            data = res.read(20_000_001)
+    except Exception as exc:
+        raise ValueError(f'{name}: failed to fetch {url}: {exc}') from exc
     if len(data) > 20_000_000:
         raise ValueError(f'{name}: source exceeds 20 MB')
     # Some upstreams contain bare percent-encoded list entries, invalid YAML.
