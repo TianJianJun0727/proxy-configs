@@ -18,6 +18,12 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install 'PyYAML==6.0.2'
       - run: python -m unittest discover -s tests -v
+      - name: Diagnose upstream access
+        run: |
+          for url in 'https://rule2-ze9.pages.dev/' 'https://rule2-ze9.pages.dev/data/_shared/artifacts/Advertising_rules_2e94175f96f58c91.yaml' 'https://rule-26r.pages.dev/' 'https://magicrule.pages.dev/'; do
+            echo "URL: $url"
+            curl -sSL --max-time 15 -o /dev/null -w 'status=%{http_code} remote_ip=%{remote_ip} content_type=%{content_type}\n' "$url" || true
+          done
       - run: python scripts/build_egern_rules.py
       - name: Commit and push changed rules
         run: |
