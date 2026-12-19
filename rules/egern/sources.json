@@ -1,0 +1,193 @@
+{
+  "sources": {
+    "Advertising": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Advertising_rules_2e94175f96f58c91.yaml",
+    "AliPay": "https://rule2-ze9.pages.dev/data/_shared/artifacts/AliPay_rules_ba71e9d326002ac1.yaml",
+    "Alibaba": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Alibaba_rules_17ba79a4e600c15c.yaml",
+    "Aliyun": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Aliyun_rules_24b15a86c631ea60.yaml",
+    "Anthropic": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Anthropic_rules_958c44204982164b.yaml",
+    "Apple": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Apple_rules_82fca435b0a84450.yaml",
+    "AppleCDN": "https://rule2-ze9.pages.dev/data/_shared/artifacts/AppleCDN_rules_150c58776e77d93f.yaml",
+    "AppleDev": "https://rule2-ze9.pages.dev/data/_shared/artifacts/AppleDev_rules_244378a65a40e257.yaml",
+    "AppleDirect": "https://rule2-ze9.pages.dev/data/_shared/artifacts/AppleDirect_rules_76cf82b74fd1d07c.yaml",
+    "AppleFirmware": "https://rule2-ze9.pages.dev/data/_shared/artifacts/AppleFirmware_rules_98b39b72a4c9fa90.yaml",
+    "AppleHardware": "https://rule2-ze9.pages.dev/data/_shared/artifacts/AppleHardware_rules_e5fefeded48d1ba9.yaml",
+    "AppleIntelligence": "https://rule2-ze9.pages.dev/data/_shared/artifacts/AppleIntelligence_rules_64ef6d23da57b5fd.yaml",
+    "AppleMedia": "https://rule2-ze9.pages.dev/data/_shared/artifacts/AppleMedia_rules_352cb3d3ecda82f3.yaml",
+    "AppleMusic": "https://rule2-ze9.pages.dev/data/_shared/artifacts/AppleMusic_rules_1a4cf12027b68cd7.yaml",
+    "ApplePKI": "https://rule-26r.pages.dev/data/_shared/artifacts/ApplePKI_rules_a458ca8ba1d4c7c6.yaml",
+    "AppleUpdate": "https://rule2-ze9.pages.dev/data/_shared/artifacts/AppleUpdate_rules_3a3544a604c6313d.yaml",
+    "Apple_APNs": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Apple_APNs_rules_b11b6fba7bae6bcf.yaml",
+    "Baidu": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Baidu_rules_07353980d86b3322.yaml",
+    "BiliBili": "https://rule2-ze9.pages.dev/data/_shared/artifacts/BiliBili_rules_6ee235035f6fa9a2.yaml",
+    "Bing": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Bing_rules_842781c8e70929b2.yaml",
+    "ByteDance": "https://rule2-ze9.pages.dev/data/_shared/artifacts/ByteDance_rules_40b0c816802cf828.yaml",
+    "China": "https://rule2-ze9.pages.dev/data/_shared/artifacts/China_rules_2039832124262e98.yaml",
+    "ChinaIPTV": "https://rule2-ze9.pages.dev/data/_shared/artifacts/ChinaIPTV_rules_11548625be7724c0.yaml",
+    "ChinaIPs": "https://rule2-ze9.pages.dev/data/_shared/artifacts/ChinaIPs_rules_10c6e31c88badcff.yaml",
+    "ChinaMax": "https://rule2-ze9.pages.dev/data/_shared/artifacts/ChinaMax_rules_526587f4e3bbe302.yaml",
+    "ChinaMedia": "https://rule2-ze9.pages.dev/data/_shared/artifacts/ChinaMedia_rules_758df5c4d1322c58.yaml",
+    "Copilot": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Copilot_rules_2a2b82c3e3695502.yaml",
+    "Cursor": "https://rule-26r.pages.dev/data/_shared/artifacts/Cursor_rules_221ddd2c84ed8fa1.yaml",
+    "Direct": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Direct_rules_18e1b283a8d6b35e.yaml",
+    "Disney": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Disney_rules_96ce2f092bf7c7e4.yaml",
+    "DouYin": "https://rule2-ze9.pages.dev/data/_shared/artifacts/DouYin_rules_074d8ea85e4cfa73.yaml",
+    "Facebook": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Facebook_rules_bf7b059a4ef842f2.yaml",
+    "Feishu": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Feishu_rules_a57549fe3699b491.yaml",
+    "Gemini": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Gemini_rules_7a6f0dda7592e153.yaml",
+    "GitHub": "https://rule2-ze9.pages.dev/data/_shared/artifacts/GitHub_rules_6bfdd181e48b8a8a.yaml",
+    "Global": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Global_rules_8536df1d600294d1.yaml",
+    "GlobalAI": "https://rule2-ze9.pages.dev/data/_shared/artifacts/GlobalAI_rules_f7fcf61ae36f83d8.yaml",
+    "Google": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Google_rules_1f5fd09f7e42c446.yaml",
+    "Grok": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Grok_rules_00e166d994e3ec12.yaml",
+    "Huawei": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Huawei_rules_94086294df46cc4d.yaml",
+    "Instagram": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Instagram_rules_c5113b1959e4645b.yaml",
+    "JingDong": "https://rule2-ze9.pages.dev/data/_shared/artifacts/JingDong_rules_1e73e48286c252a7.yaml",
+    "KuaiShou": "https://rule2-ze9.pages.dev/data/_shared/artifacts/KuaiShou_rules_d213d1d89d2f4a85.yaml",
+    "Lan": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Lan_rules_bb0af024c30f885a.yaml",
+    "MeiTuan": "https://rule2-ze9.pages.dev/data/_shared/artifacts/MeiTuan_rules_9d298f04cf9f3a08.yaml",
+    "NTPService": "https://rule2-ze9.pages.dev/data/_shared/artifacts/NTPService_rules_b58ed41fbb70fe86.yaml",
+    "NetEase": "https://rule2-ze9.pages.dev/data/_shared/artifacts/NetEase_rules_4b594d7ef37caa33.yaml",
+    "NetEaseMusic": "https://rule2-ze9.pages.dev/data/_shared/artifacts/NetEaseMusic_rules_054ccb99778fe94d.yaml",
+    "Netflix": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Netflix_rules_9ca4067af2ec76e5.yaml",
+    "OpenAI": "https://rule2-ze9.pages.dev/data/_shared/artifacts/OpenAI_rules_23894a299a003b70.yaml",
+    "Shopify": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Shopify_rules_5ca8b41cbee6b9c1.yaml",
+    "Sina": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Sina_rules_af7f3146c80500b4.yaml",
+    "Speedtest": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Speedtest_rules_aa91fd82ddef65eb.yaml",
+    "Spotify": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Spotify_rules_9406a00b8d1f743a.yaml",
+    "Telegram": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Telegram_rules_85c6f385114623d8.yaml",
+    "Tencent": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Tencent_rules_6404ac90d1e6b480.yaml",
+    "TencentCloud": "https://rule2-ze9.pages.dev/data/_shared/artifacts/TencentCloud_rules_6ef65811b55b6a46.yaml",
+    "TikTok": "https://rule2-ze9.pages.dev/data/_shared/artifacts/TikTok_rules_238c2d106d165a76.yaml",
+    "Twitter": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Twitter_rules_af56f7bb58355c80.yaml",
+    "WeChat": "https://rule2-ze9.pages.dev/data/_shared/artifacts/WeChat_rules_c3f37db247780f60.yaml",
+    "Whatsapp": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Whatsapp_rules_d8dec75c5daed34a.yaml",
+    "XianYu": "https://rule2-ze9.pages.dev/data/_shared/artifacts/XianYu_rules_61ef5f23d3d41e44.yaml",
+    "YouTube": "https://rule2-ze9.pages.dev/data/_shared/artifacts/YouTube_rules_83e3575f720eb11b.yaml",
+    "iCloud": "https://rule2-ze9.pages.dev/data/_shared/artifacts/iCloud_rules_b38e8b921d566a5c.yaml",
+    "iQIYI": "https://rule2-ze9.pages.dev/data/_shared/artifacts/iQIYI_rules_090cf6a099ce8302.yaml",
+    "iTunes": "https://rule2-ze9.pages.dev/data/_shared/artifacts/iTunes_rules_401c992fc381f73d.yaml"
+  },
+  "groups": {
+    "China": [
+      "ChinaMax",
+      "China",
+      "ChinaIPs",
+      "ChinaMedia",
+      "ChinaIPTV",
+      "Alibaba",
+      "Aliyun",
+      "AliPay",
+      "Tencent",
+      "TencentCloud",
+      "DouYin",
+      "JingDong",
+      "BiliBili",
+      "iQIYI",
+      "Huawei",
+      "ByteDance",
+      "MeiTuan",
+      "KuaiShou",
+      "Feishu",
+      "WeChat",
+      "XianYu",
+      "Baidu",
+      "NetEaseMusic",
+      "NetEase",
+      "Sina"
+    ],
+    "Apple": [
+      "Apple",
+      "AppleIntelligence",
+      "Apple_APNs",
+      "AppleCDN",
+      "AppleDirect",
+      "AppleDev",
+      "AppleFirmware",
+      "AppleUpdate",
+      "AppleMedia",
+      "AppleMusic",
+      "AppleHardware",
+      "ApplePKI",
+      "iTunes",
+      "iCloud"
+    ],
+    "Meta": [
+      "Facebook",
+      "Whatsapp",
+      "Instagram"
+    ],
+    "AI": [
+      "GlobalAI",
+      "OpenAI",
+      "Gemini",
+      "Copilot",
+      "Cursor",
+      "Grok",
+      "Anthropic"
+    ],
+    "Direct": [
+      "Direct",
+      "Lan"
+    ],
+    "OpenAI": [
+      "OpenAI"
+    ],
+    "Gemini": [
+      "Gemini"
+    ],
+    "Grok": [
+      "Grok"
+    ],
+    "Anthropic": [
+      "Anthropic"
+    ],
+    "AppleIntelligence": [
+      "AppleIntelligence"
+    ],
+    "Global": [
+      "Global"
+    ],
+    "GitHub": [
+      "GitHub"
+    ],
+    "Google": [
+      "Google"
+    ],
+    "Spotify": [
+      "Spotify"
+    ],
+    "Bing": [
+      "Bing"
+    ],
+    "TikTok": [
+      "TikTok"
+    ],
+    "Netflix": [
+      "Netflix"
+    ],
+    "Telegram": [
+      "Telegram"
+    ],
+    "Twitter": [
+      "Twitter"
+    ],
+    "YouTube": [
+      "YouTube"
+    ],
+    "Shopify": [
+      "Shopify"
+    ],
+    "Disney": [
+      "Disney"
+    ],
+    "NTPService": [
+      "NTPService"
+    ],
+    "Advertising": [
+      "Advertising"
+    ],
+    "Speedtest": [
+      "Speedtest"
+    ]
+  }
+}
