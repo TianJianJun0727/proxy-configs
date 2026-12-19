@@ -24,6 +24,21 @@ jobs:
             echo "URL: $url"
             curl -sSL --max-time 15 -o /dev/null -w 'status=%{http_code} remote_ip=%{remote_ip} content_type=%{content_type}\n' "$url" || true
           done
+      - name: Compare upstream HTTP requests
+        run: |
+          url='https://rule2-ze9.pages.dev/data/_shared/artifacts/Advertising_rules_2e94175f96f58c91.yaml'
+          getent ahostsv4 rule2-ze9.pages.dev | head -3
+          for mode in default python browser http1; do
+            echo "MODE=$mode"
+            case "$mode" in
+              default) curl -sS -D /tmp/headers -o /tmp/body --max-time 20 "$url" ;;
+              python) curl -sS -D /tmp/headers -o /tmp/body --max-time 20 -A 'Egern-Rule-Builder/1.0' "$url" ;;
+              browser) curl -sS -D /tmp/headers -o /tmp/body --max-time 20 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8' "$url" ;;
+              http1) curl --http1.1 -sS -D /tmp/headers -o /tmp/body --max-time 20 "$url" ;;
+            esac
+            head -20 /tmp/headers
+            wc -c /tmp/body
+          done
       - run: python scripts/build_egern_rules.py
       - name: Commit and push changed rules
         run: |
