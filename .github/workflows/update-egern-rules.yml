@@ -20,7 +20,7 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - name: Diagnose upstream access
         run: |
-          for url in 'https://rule2-ze9.pages.dev/' 'https://rule2-ze9.pages.dev/data/_shared/artifacts/Advertising_rules_2e94175f96f58c91.yaml' 'https://rule-26r.pages.dev/' 'https://magicrule.pages.dev/'; do
+          for url in 'https://rule2-ze9.pages.dev/' 'https://rule2-ze9.pages.dev/data/_shared/artifacts/Advertising_rules_2e94175f96f58c91.yaml' 'https://rule-26r.pages.dev/' 'https://magicrule.pages.dev/' 'https://magicrule.pages.dev/data/_shared/artifacts/Advertising_rules_2e94175f96f58c91.yaml' 'https://magicrule.pages.dev/data/_shared/artifacts/ChinaMax_rules_526587f4e3bbe302.yaml' 'https://github.com/magical404/MagicRule' 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Apple/Apple.list'; do
             echo "URL: $url"
             curl -sSL --max-time 15 -o /dev/null -w 'status=%{http_code} remote_ip=%{remote_ip} content_type=%{content_type}\n' "$url" || true
           done
